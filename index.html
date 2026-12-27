@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>Tinta y Farol</title>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <button id="sonido" class="izquierda">Sonido: sí</button>
+  <nav class="derecha">
+    <button id="descargar">Descargar texto</button>
+    <button id="nueva">Hoja nueva</button>
+  </nav>
+
+  <main id="hoja">
+    <div id="rollo">
+      <div id="escrito"><span id="letras"></span><span id="cursor"></span></div>
+    </div>
+    <div id="barra" aria-hidden="true"><i></i><i></i></div>
+    <div id="haz" aria-hidden="true"></div>
+  </main>
+
+  <p id="contador">0 letras</p>
+  <textarea id="texto" aria-label="Tu hoja" autofocus></textarea>
+  <script src="app.js"></script>
+</body>
+</html>
